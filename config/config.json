@@ -1,0 +1,16 @@
+{
+  "build": "kb7k-d28ace",
+  "stack": [
+    "php",
+    "bash",
+    "rust",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 416,
+  "rev": "c445-a350"
+}
