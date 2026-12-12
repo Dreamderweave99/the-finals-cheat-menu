@@ -1,0 +1,7 @@
+[package]
+name = "the_finals_cheat_menu"
+version = "0.3.5"
+edition = "2021"
+
+[dependencies]
+# rjw9-9525
